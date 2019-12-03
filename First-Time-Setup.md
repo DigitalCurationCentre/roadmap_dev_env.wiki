@@ -1,14 +1,16 @@
 # Downloading the Code and Environment 
 Pull down the `roadmap_dev_env repo`:  
-`$ git clone https://github.com/DigitalCurationCentre/roadmap_dev_env.git`  
+`$ git clone https://github.com/DigitalCurationCentre/roadmap_dev_env.git`   
+Switch to the newly created directory:  
+`$ cd roadmap_dev_env`  
 Checkout the `update_setup` branch:  
 `$ git checkout update_setup`  
 Initialize the `roadmap` sub-module:  
 `$ git submodule update --init --recursive`  
 This will pull in the `DMPRoadmap/roadmap` repository  
 Finally, move into the roadmap directory and checkout the development branch  
-`$ cd roadmap
-$ git checkout development`  
+`$ cd roadmap`  
+`$ git checkout development`    
 
 # Environment Setup
 Build the Dockerfile for the server  
